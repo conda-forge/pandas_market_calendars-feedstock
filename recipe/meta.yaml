@@ -1,5 +1,5 @@
 {% set name = "pandas_market_calendars" %}
-{% set version = "5.7.0" %}
+{% set version = "5.7.1" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pandas_market_calendars-{{ version }}.tar.gz
-  sha256: f3ba40a0f3073ca69cec2ab4551c236fbe6bbb4d8c541caf55f92df4d9ea29a1
+  sha256: 2eef5a0b4e7b389b73a3f67046fefc0c8c1f911e736b3c99497c9725c8476636
 
 build:
   noarch: python
